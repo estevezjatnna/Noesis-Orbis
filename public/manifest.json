@@ -1,0 +1,18 @@
+{
+  "name": "NOESIS ORBIS | The Universe of Knowledge",
+  "short_name": "NOESIS ORBIS",
+  "description": "Ecosistema educativo integral local-first con ocho departamentos interconectados.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#C5A46D",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
